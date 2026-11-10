@@ -18,7 +18,7 @@ const caches = new Map<string, AnalysisCache>();
 
 /**
  * One analysis, with `ng-checkup.config.json` applied the way the CLI applies
- * it: `ignore`, `only` and `skip` narrow the report, `attributeSelectors: true`
+ * it: `ignore`, `only` and `skip` narrow the report, `rules` add the custom-rules area, `attributeSelectors: true`
  * turns the attribute-level dead code on as the setting does, and `offline: true` in
  * the file wins over the setting, since a team that wrote it down does not
  * want the registry asked from anyone's editor either.
@@ -41,6 +41,7 @@ async function analyse(request: AnalyseRequest): Promise<AnalyseResult> {
     ...(config.ignore ? { ignore: config.ignore } : {}),
     ...(config.only ? { only: config.only } : {}),
     ...(config.skip ? { skip: config.skip } : {}),
+    ...(config.rules ? { rules: config.rules } : {}),
   });
   return { report, score: overallScore(report), ...(path ? { configPath: path } : {}) };
 }

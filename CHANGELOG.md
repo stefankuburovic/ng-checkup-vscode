@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0
+
+- Bundles ng-checkup 2.3.0. Your own `rules` from `ng-checkup.config.json` (a forbidden import or a pattern) show at the lines that break them. Production build settings that cost users show on `angular.json` or `project.json`, and `rxjs` or Angular packages locked in two majors on the lockfile. None of them is graded, so the status-bar score is the same as before on the same code.
+
 ## 0.6.0
 
 - Bundles ng-checkup 2.2.0. In an app that renders on the server, browser globals and native DOM changes in code that runs there show at their lines, as do `ngSkipHydration` and, in the translation files, messages without a translation. None of them is graded, so the status-bar score is the same as before on the same code.

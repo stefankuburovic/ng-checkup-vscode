@@ -12,7 +12,7 @@ ng-checkup grades an Angular codebase on how far it is from current Angular: the
 - **The modernization score** (0 to 100) in the status bar. Click it for the full ng-checkup HTML report beside your code, or open the same page in the browser to print or save it as PDF.
 - **Dead code where it sits.** Files nothing imports, and components and pipes no template uses, show on their own line, so deleting them is one click away. Turn on `ng-checkup.attributeSelectors` to also see directives no template matches, and inputs and outputs no template binds.
 - **Up to date after every save.** Only the files that changed are parsed again, in a worker thread, so typing never waits for the analysis.
-- **Your configuration.** `ng-checkup.config.json` in the workspace root applies here as it does in CI: `ignore`, `only`, `skip`, `offline` and `attributeSelectors`.
+- **Your configuration.** `ng-checkup.config.json` in the workspace root applies here as it does in CI: `ignore`, `only`, `skip`, `offline`, `attributeSelectors` and your own `rules`, whose violations show at their lines.
 
 A strict flag that is off (`strictNullChecks`, `noImplicitAny`, `strictTemplates`) shows on the tsconfig line that sets it, following `extends`. Findings about the project as a whole, such as an outdated Angular or an end-of-life package, are attached to `package.json`, the same place GitHub code scanning shows them with ng-checkup's SARIF output.
 
