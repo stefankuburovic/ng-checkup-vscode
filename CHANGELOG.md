@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+
+- Bundles ng-checkup 2.4.0. Functions with a cognitive complexity above 15 show at their line, as do `.subscribe()` calls with another inside, getters that filter or sort read from a template, `<img>` without `NgOptimizedImage`, and, on `package.json`, runtime dependencies nothing uses. `ignoreDependencies` in `ng-checkup.config.json` leaves a package out of that last one. Also the lint setup, the `@angular/animations` package and Jasmine-only APIs. None of them is graded, so the status-bar score is the same as before on the same code.
+
 ## 0.7.0
 
 - Bundles ng-checkup 2.3.0. Your own `rules` from `ng-checkup.config.json` (a forbidden import or a pattern) show at the lines that break them. Production build settings that cost users show on `angular.json` or `project.json`, and `rxjs` or Angular packages locked in two majors on the lockfile. None of them is graded, so the status-bar score is the same as before on the same code.
