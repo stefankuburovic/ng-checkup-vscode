@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.8.1
 
 - New icon: the ng-checkup mark on its gradient tile, and a dark gallery banner to match.
+- Bundles ng-checkup 2.4.1. No change to the findings, grades or score the extension shows.
 
 ## 0.8.0
 
